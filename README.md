@@ -54,6 +54,7 @@ To simplify grocery product management and maintain inventory information using 
 ## 👩‍💻 Developer
 
 **Sathyapriya R**
+## 📸 Project Screenshots
 
 M.Sc Computer Science Student
 
