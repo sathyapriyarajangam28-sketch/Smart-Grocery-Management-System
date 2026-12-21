@@ -50,11 +50,37 @@ The Smart Grocery Management System is a desktop application developed using Pyt
 ## 🎯 Project Objective
 
 To simplify grocery product management and maintain inventory information using a Python-based desktop application.
+## 📸 Project Screenshots
+## 📸 Project Screenshots
+
+### 1. Login Page
+![Login Page](01_Login_Page.png)
+
+### 2. Home Dashboard
+![Home Dashboard](02_Home_Dashboard.png)
+
+### 3. Add Product
+![Add Product](03_Add_Product.png)
+
+### 4. View Product
+![View Product](04_View_Product.png)
+
+### 5. Update Product
+![Update Product](05_Update_Product.png)
+
+### 6. Stock Check
+![Stock Check](06_Stock_Check.png)
+
+### 7. Reports
+![Reports](07_Reports.png)
+
+### 8. Full Report
+![Full Report](08_Full_Report.png)
 
 ## 👩‍💻 Developer
 
 **Sathyapriya R**
-## 📸 Project Screenshots
+
 
 M.Sc Computer Science Student
 
